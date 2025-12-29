@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DESKTOP-21RFT4C_BODYASQL.ProjectsDW"
+  DTS:DTSID="{B50FC6C0-F533-4C36-B812-E036E183960C}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=Yaryna;Initial Catalog=ProjectsDW;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Application Name=SSIS-{B50FC6C0-F533-4C36-B812-E036E183960C}DESKTOP-21RFT4C_BODYASQL.ProjectsDW;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
