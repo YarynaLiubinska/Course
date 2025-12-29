@@ -2,8 +2,8 @@
 <RptDataSource xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="DataSource1">
   <ConnectionProperties>
     <Extension>OLEDB-MD</Extension>
-    <ConnectString>Data Source=YARYNA;Initial Catalog=ProjMultidimensionalProject</ConnectString>
+    <ConnectString>Data Source=localhost;Initial Catalog=ProjMultidimensionalProject</ConnectString>
     <IntegratedSecurity>true</IntegratedSecurity>
   </ConnectionProperties>
-  <DataSourceID>d3825911-5217-44f6-a47e-264a772ba94e</DataSourceID>
+  <DataSourceID>e964c31f-e3bd-47bf-a5f9-2f20e47942fc</DataSourceID>
 </RptDataSource>

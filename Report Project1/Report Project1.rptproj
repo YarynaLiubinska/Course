@@ -50,9 +50,16 @@
   </PropertyGroup>
   <ItemGroup>
     <DataSet Include="DataSet1.rsd" />
+    <DataSet Include="DataSet2.rsd" />
+    <DataSet Include="DataSet3.rsd" />
+    <DataSet Include="DataSet4.rsd" />
+    <DataSet Include="DataSet5.rsd" />
   </ItemGroup>
   <ItemGroup>
     <DataSource Include="DataSource1.rds" />
+  </ItemGroup>
+  <ItemGroup>
+    <Report Include="Report1.rdl" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath)\Reporting Services\Microsoft.ReportingServices.MSBuilder.targets" />
 </Project>
